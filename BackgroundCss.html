@@ -1,0 +1,262 @@
+<!-- <html>
+<head>
+    <title>Background</title>
+
+    <style>
+       body {
+            background-image: url("Backimg.png");
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            height: 100vh;
+            margin: 0;
+        }
+
+        input {
+            margin-bottom: 30px;
+            margin-right: 60px;
+        }
+
+        option {
+            margin-bottom: 30px;
+            margin-right: 60px;
+        }
+
+        label {
+            display:inline-block;
+            width:150px;
+        }
+
+        input, select, textarea {
+            flex: 1;
+            padding: 5px;
+        }
+       
+        .gender-gr {
+          display: flex;
+          align-items: center;
+          gap: 1px;
+        }
+    </style>
+</head>
+
+<body>
+<form>
+        <center><h1>Student Register</h1></center>
+    
+        <label>Register Number </label><input type="text" placeholder="Enter register number"><br>
+    
+        <label>First Name:</label><input type="text" placeholder="Enter First Name">
+    
+        <label>Last Name</label><input type="text" placeholder="Ente Last Name"> <br>
+    
+        <label>Password</label><input type="password" placeholder="Enter password">  <label>Re-Password</label><input type="password" placeholder="Enter Re-password"><br>
+    
+        <label>Age</label><input type="number" placeholder="Enter age"><br>
+    
+        <label>Email</label><input type="email" placeholder="Enter Email"><br>
+    
+        <label>Mobile Number</label><input type="number" placeholder="Enter Mobile number"> <label>Date of Birth</label><input type="date" ><br>
+    
+        <div class="gender-gr">   
+        <label>Gender</label><input type="radio" name="gender" id="male" value="male">Male
+        <input type="radio" id="female" name="gender" value="female">Female <br>
+        </div>
+    
+        <label>Address</label><textarea cols="20" rows="5" ></textarea><br>
+
+        <label>City</label><select>
+            <option>Maduari</option>
+            <option>Chennai</option>
+            <option>Coimbatore</option>
+            <option>Tiruneveli</option>
+            <option>Theni</option>
+            <option>Dindugal</option>
+        </select>
+        
+        <label>State</label><select>
+            <option>Tamil Nadu</option>
+            <option>Kerla</option>
+            <option>Mumbai</option>
+            <option>Hydarbed</option>
+            <option>Kolkata</option>
+            <option>Haryna</option>
+        </select><br>
+   
+        <label>Upload Photo</label><input type="file"><br>
+
+       <input type="submit"> <input type="reset">
+
+    </form> 
+    
+</body>
+
+</html> -->
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Register</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:url("Backimg.png") no-repeat center center/cover;
+}
+
+.container{
+    width:800px;
+    margin:5px auto;
+    background:rgba(255,255,255,0.85);
+    padding:30px;
+    border-radius:10px;
+}
+
+h1{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.form-group{
+    display:grid;
+    grid-template-columns:180px 1fr 180px 1fr;
+    gap:30px;
+    margin-bottom:15px;
+    align-items:center;
+}
+
+input, select, textarea{
+    padding:8px;
+    width:100%;
+}
+
+.gender{
+    display:flex;
+    gap:20px;
+    align-items:center;
+}
+
+.buttons{
+    text-align:center;
+    margin-top:20px;
+}
+
+button{
+    padding:10px 20px;
+    margin:10px;
+}
+
+.skills label{
+    /* display:block; */
+    margin-bottom:10px;
+}
+
+/* .skills input{
+   margin-bottom: 5px;
+} */
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<h1>Student Register</h1>
+
+<form>
+
+<div class="form-group">
+<label>Register Number</label>
+<input type="text">
+
+</div>
+
+<div class="form-group">
+<label>First Name</label>
+<input type="text">
+
+<label>Last Name</label>
+<input type="text">
+</div>
+
+<div class="form-group">
+<label>Password</label>
+<input type="password">
+
+<label>Re-Password</label>
+<input type="password">
+</div>
+
+<div class="form-group">
+<label>Age</label>
+<input type="number">
+
+<label>Email</label>
+<input type="email">
+</div>
+
+<div class="form-group">
+<label>Mobile Number</label>
+<input type="text">
+
+<label>Date of Birth</label>
+<input type="date">
+</div>
+
+<div class="form-group">
+<label>Gender</label>
+<div class="gender">
+<input type="radio" name="g"> Male
+<input type="radio" name="g"> Female
+</div>
+</div>
+
+<div class="form-group">
+    <label>Skills</label>
+    <div class="skills">
+        <label><input type="checkbox"> Java</label>
+        <label><input type="checkbox"> ReactJs</label>
+        <label><input type="checkbox"> MySql</label>
+        <label><input type="checkbox"> JavaScript</label>
+        <label><input type="checkbox"> SpringBoot</label>
+</div>
+</div>
+
+<div class="form-group">
+<label>Address</label>
+<textarea rows="4"></textarea>
+</div>
+
+<div class="form-group">
+<label>City</label>
+<select>
+<option>Madurai</option>
+<option>Chennai</option>
+</select>
+
+<label>State</label>
+<select>
+<option>Tamil Nadu</option>
+<option>Kerala</option>
+</select>
+</div>
+
+<div class="form-group">
+<label>Upload Photo</label>
+<input type="file">
+</div>
+
+<div class="buttons">
+<button type="submit">Submit</button>
+<button type="reset">Reset</button>
+</div>
+
+<div class="form-group">
+   <button><a href="Formtask1.html">Login</a></button> 
+</div>
+
+</form>
+</div>
+
+</body>
+</html>
